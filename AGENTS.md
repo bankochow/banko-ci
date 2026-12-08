@@ -1,5 +1,7 @@
 # Agent notes
 
+Every change follows the [Code quality bar](https://github.com/d4mie/code-quality-bar). Tests must fail when their guard is removed, with the broken-build controls in the PR body.
+
 ## GitHub identity
 
 Always attribute work on this codebase to **d4mie** (`Damilola Ogunnaike <damio.ogunnaike@gmail.com>`).
